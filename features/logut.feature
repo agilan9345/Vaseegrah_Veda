@@ -11,3 +11,4 @@ Feature: Logout functionality (Vaseegrah veda)
     When user clicks on account section
     And user clicks on logout button
     Then user should be logged out successfully
+    
