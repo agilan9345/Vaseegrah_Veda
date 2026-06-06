@@ -1,0 +1,123 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "register-page-(vaseegrah-veda);validating-register-with-existing-email",
+        "keyword": "Scenario Outline",
+        "line": 34,
+        "name": "Validating register with existing email",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1539838599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1419526700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 26,
+            "name": "click the sign or register",
+            "match": {
+              "location": "step-definitions\\register.step.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 773919100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 27,
+            "name": "click the create a account",
+            "match": {
+              "location": "step-definitions\\register.step.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 919755099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 28,
+            "name": "Enter you \"agilanmunisamy2003@gmail.com\" in textbox",
+            "match": {
+              "location": "step-definitions\\register.step.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 515719100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 29,
+            "name": "click the register button",
+            "match": {
+              "location": "step-definitions\\register.step.js:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 882433999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 30,
+            "name": "user should see register error message",
+            "match": {
+              "location": "step-definitions\\register.step.js:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 566100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 564300199
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@InvalidRegister",
+            "line": 23
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "register-page-(vaseegrah-veda)",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Register Page (Vaseegrah veda)",
+    "tags": [],
+    "uri": "features\\register.feature"
+  }
+]
