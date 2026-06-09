@@ -4,7 +4,8 @@ const { setDefaultTimeout } = require('@cucumber/cucumber');
 
 const { VasiLogout } = require('../pages/Logout.page');
 const { VassiRegister } = require('../pages/Register.page');
-
+const{VassiNavbar} = require('../pages/navbar.page');
+const { SearchPage } = require('../pages/Searchbar.page');
 setDefaultTimeout(60 * 1000);
 
 Before(async function () {
@@ -41,6 +42,10 @@ Before(async function () {
 
   // Register Page Object
   this.VassiRegister = new VassiRegister(this.page);
+
+  this.VassiNavbar = new VassiNavbar(this.page);
+
+  this.SearchPage =new SearchPage(this.page);
 
 });
 

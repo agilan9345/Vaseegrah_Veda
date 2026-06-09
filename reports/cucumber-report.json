@@ -4,95 +4,69 @@
     "elements": [
       {
         "description": "",
-        "id": "register-page-(vaseegrah-veda);validating-register-with-existing-email",
+        "id": "search-bar-validation---vaseegrah-veda;validate-search-with-different-inputs",
         "keyword": "Scenario Outline",
-        "line": 34,
-        "name": "Validating register with existing email",
+        "line": 13,
+        "name": "Validate search with different inputs",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 1539838599
+              "duration": 1585761400
             }
           },
           {
             "arguments": [],
             "keyword": "Given ",
-            "line": 4,
-            "name": "user on the E-commerce website home page",
+            "line": 6,
+            "name": "user is on vaseegrah veda home page",
             "match": {
-              "location": "step-definitions\\login.steps.js:5"
+              "location": "step-definitions\\Searchbar.steps.js:6"
             },
             "result": {
               "status": "passed",
-              "duration": 1419526700
+              "duration": 2547798299
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
-            "line": 26,
-            "name": "click the sign or register",
+            "line": 7,
+            "name": "user enters \"Hair oil\" in the search bar",
             "match": {
-              "location": "step-definitions\\register.step.js:5"
+              "location": "step-definitions\\Searchbar.steps.js:14"
             },
             "result": {
               "status": "passed",
-              "duration": 773919100
+              "duration": 75291299
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 27,
-            "name": "click the create a account",
+            "line": 8,
+            "name": "user clicks the search button",
             "match": {
-              "location": "step-definitions\\register.step.js:11"
+              "location": "step-definitions\\Searchbar.steps.js:20"
             },
             "result": {
               "status": "passed",
-              "duration": 919755099
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 28,
-            "name": "Enter you \"agilanmunisamy2003@gmail.com\" in textbox",
-            "match": {
-              "location": "step-definitions\\register.step.js:18"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 515719100
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 29,
-            "name": "click the register button",
-            "match": {
-              "location": "step-definitions\\register.step.js:25"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 882433999
+              "duration": 1134990899
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 30,
-            "name": "user should see register error message",
+            "line": 9,
+            "name": "\"18 results\" should be displayed",
             "match": {
-              "location": "step-definitions\\register.step.js:37"
+              "location": "step-definitions\\Searchbar.steps.js:26"
             },
             "result": {
               "status": "passed",
-              "duration": 566100
+              "duration": 390728599
             }
           },
           {
@@ -100,24 +74,444 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 564300199
+              "duration": 432757300
             }
           }
         ],
         "tags": [
           {
-            "name": "@InvalidRegister",
-            "line": 23
+            "name": "@searchbar",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "search-bar-validation---vaseegrah-veda;validate-search-with-different-inputs",
+        "keyword": "Scenario Outline",
+        "line": 14,
+        "name": "Validate search with different inputs",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1966125500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "user is on vaseegrah veda home page",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2514465199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "user enters \"HAIR OIL\" in the search bar",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 50024699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "user clicks the search button",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1067230400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "\"18 results\" should be displayed",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 243208399
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 461464199
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@searchbar",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "search-bar-validation---vaseegrah-veda;validate-search-with-different-inputs",
+        "keyword": "Scenario Outline",
+        "line": 15,
+        "name": "Validate search with different inputs",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1844003800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "user is on vaseegrah veda home page",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2373722399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "user enters \"7868242626629364\" in the search bar",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 51234100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "user clicks the search button",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 941753899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "\"No products were found matching your selection\" should be displayed",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 248648800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 411304500
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@searchbar",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "search-bar-validation---vaseegrah-veda;validate-search-with-different-inputs",
+        "keyword": "Scenario Outline",
+        "line": 16,
+        "name": "Validate search with different inputs",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1584618599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "user is on vaseegrah veda home page",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2333353899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "user enters \"@%%&^&^*$%%$^\" in the search bar",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 52613199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "user clicks the search button",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1044685099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "\"No products were found matching your selection\" should be displayed",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 247222699
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 321246400
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@searchbar",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "search-bar-validation---vaseegrah-veda;validate-search-with-different-inputs",
+        "keyword": "Scenario Outline",
+        "line": 17,
+        "name": "Validate search with different inputs",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1587747300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "user is on vaseegrah veda home page",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2089311499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "user enters \"hqgedgi2gd2gdg\" in the search bar",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 72132699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "user clicks the search button",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1009114399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "\"No products were found matching your selection\" should be displayed",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 252580099
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 403498899
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@searchbar",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "search-bar-validation---vaseegrah-veda;validate-search-with-different-inputs",
+        "keyword": "Scenario Outline",
+        "line": 18,
+        "name": "Validate search with different inputs",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1805410200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "user is on vaseegrah veda home page",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2309612499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "user enters \"randomtest123\" in the search bar",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 49295599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "user clicks the search button",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1068079799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "\"No products were found matching your selection\" should be displayed",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 239079700
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 396420799
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@searchbar",
+            "line": 3
           }
         ],
         "type": "scenario"
       }
     ],
-    "id": "register-page-(vaseegrah-veda)",
+    "id": "search-bar-validation---vaseegrah-veda",
     "line": 1,
     "keyword": "Feature",
-    "name": "Register Page (Vaseegrah veda)",
+    "name": "Search Bar Validation - Vaseegrah Veda",
     "tags": [],
-    "uri": "features\\register.feature"
+    "uri": "features\\searchbar.feature"
   }
 ]
