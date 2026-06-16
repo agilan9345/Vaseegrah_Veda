@@ -4,17 +4,17 @@
     "elements": [
       {
         "description": "",
-        "id": "empty-wishlist;empty-wishlist",
+        "id": "check-all-tags;validate-the-all-tags-in-vaseegrah-veda",
         "keyword": "Scenario",
         "line": 11,
-        "name": "Empty WishList",
+        "name": "Validate the all tags in Vaseegrah veda",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 1592009000
+              "duration": 1913720699
             }
           },
           {
@@ -27,7 +27,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1171368199
+              "duration": 1110285000
             }
           },
           {
@@ -40,7 +40,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 522932299
+              "duration": 940236200
             }
           },
           {
@@ -53,7 +53,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 56055099
+              "duration": 478197900
             }
           },
           {
@@ -66,7 +66,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 286805399
+              "duration": 159598100
             }
           },
           {
@@ -79,46 +79,33 @@
             },
             "result": {
               "status": "passed",
-              "duration": 11994871599
+              "duration": 5764289399
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
             "line": 12,
-            "name": "user click on the Empty WishList",
+            "name": "user click the shop link vv home page",
             "match": {
-              "location": "step-definitions\\Empty_WishList.step.js:4"
+              "location": "step-definitions\\CheckTagsProduct.step.js:4"
             },
             "result": {
               "status": "passed",
-              "duration": 1441492800
+              "duration": 1024184199
             }
           },
           {
             "arguments": [],
-            "keyword": "Then ",
+            "keyword": "And ",
             "line": 13,
-            "name": "user should able see the message",
+            "name": "click all tags check the relavent product is visible",
             "match": {
-              "location": "step-definitions\\Empty_WishList.step.js:10"
+              "location": "step-definitions\\CheckTagsProduct.step.js:9"
             },
             "result": {
               "status": "passed",
-              "duration": 221613300
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 14,
-            "name": "goback to home page",
-            "match": {
-              "location": "step-definitions\\Empty_WishList.step.js:15"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 1572849500
+              "duration": 17718199
             }
           },
           {
@@ -126,24 +113,24 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 579623700
+              "duration": 949919399
             }
           }
         ],
         "tags": [
           {
-            "name": "@EmptyWishList",
+            "name": "@Tags",
             "line": 10
           }
         ],
         "type": "scenario"
       }
     ],
-    "id": "empty-wishlist",
+    "id": "check-all-tags",
     "line": 1,
     "keyword": "Feature",
-    "name": "Empty WishList",
+    "name": "check all tags",
     "tags": [],
-    "uri": "features\\Empty_WishList.feature"
+    "uri": "features\\CheckTagsProducts.feature"
   }
 ]
