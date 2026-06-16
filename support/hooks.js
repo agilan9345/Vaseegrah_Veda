@@ -1,11 +1,15 @@
-const { Before, After } = require('@cucumber/cucumber');
+const { Before, After, setDefaultTimeout } = require('@cucumber/cucumber');
 const { chromium, firefox, webkit } = require('playwright');
-const { setDefaultTimeout } = require('@cucumber/cucumber');
 
 const { VasiLogout } = require('../pages/Logout.page');
 const { VassiRegister } = require('../pages/Register.page');
-const{VassiNavbar} = require('../pages/navbar.page');
+const { VassiNavbar } = require('../pages/navbar.page');
 const { SearchPage } = require('../pages/Searchbar.page');
+const{VassiEmptyCart}=require('../pages/Empty_Cart.page');
+const{VassiEmptyWishList} = require ('../pages/Empty_WishList.page')
+
+const fs = require('fs');
+
 setDefaultTimeout(60 * 1000);
 
 Before(async function () {
@@ -24,6 +28,7 @@ Before(async function () {
 
     default:
       this.browser = await chromium.launch({ headless: false });
+
   }
 
   this.context = await this.browser.newContext({
@@ -37,26 +42,46 @@ Before(async function () {
 
   this.page = await this.context.newPage();
 
-  // Logout Page Object
+  // Page Objects
   this.vasiLogout = new VasiLogout(this.page);
-
-  // Register Page Object
   this.VassiRegister = new VassiRegister(this.page);
-
   this.VassiNavbar = new VassiNavbar(this.page);
-
-  this.SearchPage =new SearchPage(this.page);
+  this.SearchPage = new SearchPage(this.page);
+  this.VassiEmptyCart=new VassiEmptyCart(this.page);
+  this.VassiEmptyWishList=new VassiEmptyWishList(this.page);
 
 });
 
 After(async function (scenario) {
 
+  const videoPath = await this.page.video().path();
+
+  // Capture screenshot for failed tests
   if (scenario.result.status === 'FAILED') {
 
     await this.page.screenshot({
+
       path: `reports/screenshot/${scenario.pickle.name}.png`,
       fullPage: true,
+
     });
+
+    console.log('Test Failed - Video Saved:', videoPath);
+
+  }
+
+  // Delete video for passed tests
+  else {
+
+    await this.page.close();
+
+    if (fs.existsSync(videoPath)) {
+
+      fs.unlinkSync(videoPath);
+
+      console.log('Passed Test Video Deleted');
+
+    }
 
   }
 
