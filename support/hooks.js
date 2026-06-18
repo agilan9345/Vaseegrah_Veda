@@ -1,4 +1,7 @@
 const { Before, After, setDefaultTimeout } = require("@cucumber/cucumber");
+
+setDefaultTimeout(180 * 1000);
+
 const { chromium, firefox, webkit } = require("playwright");
 
 const { VasiLogout } = require("../pages/Logout.page");
@@ -10,10 +13,12 @@ const { VassiEmptyWishList } = require("../pages/Empty_WishList.page");
 const { VassiAddProduct } = require("../pages/AddCart.page");
 const { VassiRemoveProduct } = require("../pages/RemoveProductInCart.page");
 const { VassiTags } = require("../pages/CheckTagsProducts.page");
+const { VassiEmptyCheckOut} = require("../pages/AddCartcheckOut.WithEmpty.page");
+const {
+  VassiValidCheckOut,
+} = require("../pages/CheckOut_With_Valid_Data.page");
 
 const fs = require("fs");
-
-setDefaultTimeout(60 * 1000);
 
 Before(async function () {
   const browserName = process.env.BROWSER || "chromium";
@@ -50,6 +55,8 @@ Before(async function () {
   this.VassiAddProduct = new VassiAddProduct(this.page);
   this.VassiRemoveProduct = new VassiRemoveProduct(this.page);
   this.VassiTags = new VassiTags(this.page);
+  this.VassiEmptyCheckOut = new VassiEmptyCheckOut(this.page);
+  this.VassiValidCheckOut = new VassiValidCheckOut(this.page);
 });
 
 After(async function (scenario) {

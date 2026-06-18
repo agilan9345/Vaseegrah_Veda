@@ -1,6 +1,6 @@
 Feature: Login E-commerce website (Vaseegrah veda)
 
-@valid_Login
+    @valid_Login
     Scenario Outline: Valid login functionality
         Given user on the E-commerce website home page
         When user click the sign in or Register Button
@@ -9,11 +9,11 @@ Feature: Login E-commerce website (Vaseegrah veda)
         Then Check your on the product page
 
         Examples:
-            | email                   | password   |
-            | agilan2472003@gmail.com | Agilan@123 |
+            | email                    | password   |
+            | agilanmunisamy2003@gmail | Agilan@123 |
 
 
-@Invalid_Login
+    @Invalid_Login
     Scenario Outline: Invalid login functionality
         Given user on the E-commerce website home page
         When user click the sign in or Register Button
@@ -22,7 +22,7 @@ Feature: Login E-commerce website (Vaseegrah veda)
         Then check "<errormessage>"
 
         Examples:
-            | email                   | password   | errormessage                                   |
+            | email                   | password   | errormessage                                    |
             |                         |            | Wrong username or password. Please try again!!! |
             | agilan2472003@gmail.com | Agilan@12  | Wrong username or password. Please try again!!! |
             | agilan62436@gmail.com   | Agilan@123 | Wrong username or password. Please try again!!! |

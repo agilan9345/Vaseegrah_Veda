@@ -7,6 +7,8 @@ const options = {
   reportSuiteAsScenarios: true,
   launchReport: true,
 
+   name: "E-commerce Automation Report",
+
   metadata: {
     "App Name": "E-Commerce Website",
     "Test Environment": "QA",

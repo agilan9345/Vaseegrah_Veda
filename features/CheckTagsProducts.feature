@@ -9,7 +9,7 @@ Background:
 
 @Tags
 Scenario: Validate the all tags in Vaseegrah veda
-When user click the shop link vv home page
+When user click the shop link vv home page 
 And click all tags check the relavent product is visible
 
 

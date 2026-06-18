@@ -1,4 +1,5 @@
 Feature: Add Product to cart 
+
  Background:
     Given user on the E-commerce website home page
     When user click the sign in or Register Button
@@ -10,7 +11,7 @@ Feature: Add Product to cart
 Scenario: Add Product to cart
 When user click the shop link in navbar
 And Add a product to the cart
-
+ 
 
 
 

@@ -27,6 +27,8 @@ class VassiAddProduct {
 
     await this.addToCartButtons.nth(3).click();
     await this.closeLocator.click();
+
+    //await this.page.locator('close-cart-side').click();
   }
 }
 
