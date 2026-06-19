@@ -1,54 +1,77 @@
+const { expect } = require("@playwright/test");
+
 class VassiValidCheckOut {
-    constructor(page) {
-        this.page = page;
+  constructor(page) {
+    this.page = page;
 
-        // ✅ Locators
-        this.emailField = "input[type='email']";
+    this.firstName = page.locator("#billing-first_name");
+    this.lastName = page.locator("#billing-last_name");
+    this.address = page.locator("#billing-address_1");
+    this.city = page.locator("#billing-city");
+    this.postalCode = page.locator("#billing-postcode");
+    this.phone = page.locator("#billing-phone");
+  }
 
-        this.firstName = "#firstName";
-        this.lastName = "#lastName";
-        this.address = "#address";
-        this.city = "#city";
-        this.state = "#state";
-        this.postalCode = "#postalCode";
-        this.phone = "#phone";
+  async userOnCheckOutPage() {
+    await expect(this.page).toHaveURL("https://vaseegrahveda.com/checkout/");
+  }
 
-        this.orderSummary = "text=Order Summary";
-        this.placeOrderBtn = "button:has-text('Place Order')";
+  async emailPresent() {
+    await expect(this.page.locator('input[type="email"]')).toHaveValue(
+      "Agilanmunisamy2003@gmail.com",
+    );
+  }
+  async userDetails(firstName, lastName, address, city, postalCode, phone) {
+    console.log("firstName:", firstName);
+    console.log("lastName:", lastName);
+    console.log("address:", address);
+    console.log("city:", city);
+    console.log("postalCode:", postalCode);
+    console.log("phone:", phone);
 
-        // Generic error locator
-        this.errorMessage = "text=Please enter";
+    await this.page
+      .locator("#billing-country")
+      .selectOption({ label: "India" });
+    await this.firstName.fill(firstName);
+    await this.lastName.fill(lastName);
+    await this.address.fill(address);
+    await this.city.fill(city);
+    await this.page
+      .locator("#billing-state")
+      .selectOption({ label: "Tamil Nadu" });
+    await this.postalCode.fill(postalCode);
+    await this.phone.fill(phone);
+    await this.postalCode.fill(postalCode);
+
+  }
+
+  async validateCheckBox() {
+    const checkBoxes = this.page.locator(
+      ".wc-block-components-checkbox__input",
+    );
+
+    const count = await checkBoxes.count();
+
+    for (let i = 0; i < count; i++) {
+      const checkbox = checkBoxes.nth(i);
+
+      if (!(await checkbox.isChecked())) {
+        await checkbox.check();
+      }
     }
+  }
 
-    async verifyCheckoutPage() {
-        await this.page.waitForURL(/checkout/);
-    }
+  async orderSummary() {
+    await expect(this.page.getByText("Order summary")).toBeVisible();
+  }
 
-    async getEmailValue() {
-        return await this.page.locator(this.emailField).inputValue();
-    }
+  async placeOrder() {
+    await this.page.getByRole("button", { name: "Place Order" }).click();
 
-    async fillForm(data) {
-        await this.page.fill(this.firstName, data.firstName);
-        await this.page.fill(this.lastName, data.lastName);
-        await this.page.fill(this.address, data.address);
-        await this.page.fill(this.city, data.city);
-        await this.page.fill(this.state, data.state);
-        await this.page.fill(this.postalCode, data.postalCode);
-        await this.page.fill(this.phone, data.phone);
-    }
-
-    async verifyOrderSummary() {
-        await this.page.locator(this.orderSummary).waitFor();
-    }
-
-    async clickPlaceOrder() {
-        await this.page.click(this.placeOrderBtn);
-    }
-
-    async getErrorMessage() {
-        return await this.page.locator(this.errorMessage).first().textContent();
-    }
+    await expect(this.page).toHaveURL(
+    'https://api.cashfree.com/checkout/'
+);
+  }
 }
 
 module.exports = { VassiValidCheckOut };

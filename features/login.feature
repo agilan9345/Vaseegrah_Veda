@@ -10,7 +10,7 @@ Feature: Login E-commerce website (Vaseegrah veda)
 
         Examples:
             | email                    | password   |
-            | agilanmunisamy2003@gmail | Agilan@123 |
+            | agilanmunisamy2003@gmail.com | Agilan@123 |
 
 
     @Invalid_Login

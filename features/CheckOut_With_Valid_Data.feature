@@ -3,7 +3,7 @@ Feature: Checkout functionality
     Background:
         Given user on the E-commerce website home page
         When user click the sign in or Register Button
-        And Enter user "Agilan2472003@gmail.com" and "Agilan@123"
+        And Enter user "agilanmunisamy2003@gmail.com" and "Agilan@123"
         And click login button
         Then user should be on the product page
         When user click the shop link in navbar
@@ -13,20 +13,12 @@ Feature: Checkout functionality
         And check it redirect the order summary page
 
     @checkoutValid
-    Scenario Outline: Checkout with multiple data sets
+    Scenario: Checkout with valid data
+
         When user on checkout page
         Then Confirm the email is present in contact information
-        When user enter checkout details "<firstName>" "<lastName>" "<address>" "<city>" "<state>" "<postalCode>" "<phone>"
+
+        When user enter checkout details
+        And user click the both check box of Addition order information
         And user verifies order summary
         And click the place order button the check out page
-        Then user should see "<expectedResult>"
-
-        Examples:
-            | firstName | lastName | address     | city        | state | postalCode | phone      | expectedResult                    |
-            |           | M        | Krishnagiri | Krishnagiri | TN    | 600001     | 9876543210 | Please enter a valid first name   |
-            | Agilan    |          | Krishnagiri | Krishnagiri | TN    | 600001     | 9876543210 | Please enter a valid last name    |
-            | Agilan    | M        |             | Krishnagiri | TN    | 600001     | 9876543210 | Please enter a valid address      |
-            | Agilan    | M        | Krishnagiri |             | TN    | 600001     | 9876543210 | Please enter a valid city         |
-            | Agilan    | M        | Krishnagiri | Krishnagiri | TN    |            | 9876543210 | Please enter a valid state/county |
-            | Agilan    | M        | Krishnagiri | Krishnagiri | TN    | 600001     |            | Please enter a valid phone        |
-         

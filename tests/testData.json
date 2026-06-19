@@ -1,11 +1,10 @@
 {
-  
   "valid_user": {
+    "country":"India",
     "firstName": "Agilan",
     "lastName": "Munisamy",
     "address": "Modikuppam(Village), Nakkalpatti(Post)",
     "city": "Krishnagiri",
-    "state": "TN",
     "postalCode": "635203",
     "phone": "9345973279"
   }

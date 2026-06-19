@@ -1,66 +1,41 @@
 const { When, Then } = require("@cucumber/cucumber");
-const { expect } = require("@playwright/test");
 
-const { VassiValidCheckOut } = require("../pages/CheckOut_With_Valid_Data.page");
 const testData = require("../tests/testData.json");
 
-let checkoutPage;
-
-// ✅ Step 1
 When("user on checkout page", async function () {
-    checkoutPage = new VassiValidCheckOut(this.page);
-    await checkoutPage.verifyCheckoutPage();
+  await this.VassiValidCheckOut.userOnCheckOutPage();
 });
 
-
-// ✅ Step 2
 Then("Confirm the email is present in contact information", async function () {
-    const email = await checkoutPage.getEmailValue();
-    expect(email.length).toBeGreaterThan(0);
+  await this.VassiValidCheckOut.emailPresent();
 });
 
+When("user enter checkout details", async function () {
+  const user = testData.valid_user;
+  console.log("USER DATA =", user);
+  await this.VassiValidCheckOut.userDetails(
+  
+    user.firstName,
+    user.lastName,
+    user.address,
+    user.city,
+    user.postalCode,
+    user.phone
 
-// ✅ Step 3 (IMPORTANT LOGIC HERE ✅)
+  );
+});
+
 When(
-"user enter checkout details {string} {string} {string} {string} {string} {string} {string}",
-async function (fName, lName, addr, city, state, postal, phone) {
+  "user click the both check box of Addition order information",
+  async function () {
+    await this.VassiValidCheckOut.validateCheckBox();
+  },
+);
 
-    const valid = testData.valid_user;
-
-    const formData = {
-        firstName: fName || valid.firstName,
-        lastName: lName || valid.lastName,
-        address: addr || valid.address,
-        city: city || valid.city,
-        state: state || valid.state,
-        postalCode: postal || valid.postalCode,
-        phone: phone || valid.phone
-    };
-
-    await checkoutPage.fillForm(formData);
-});
-
-
-// ✅ Step 4
 When("user verifies order summary", async function () {
-    await checkoutPage.verifyOrderSummary();
+  await this.VassiValidCheckOut.orderSummary();
 });
 
-
-// ✅ Step 5
 When("click the place order button the check out page", async function () {
-    await checkoutPage.clickPlaceOrder();
+  await this.VassiValidCheckOut.placeOrder();
 });
-
-
-// ✅ Step 6 (Validation)
-Then("user should see {string}", async function (expected) {
-
-    if (expected === "Payment Page") {
-        await expect(this.page).toHaveURL(/payment/);
-    } else {
-        const error = await checkoutPage.getErrorMessage();
-        expect(error).toContain(expected);
-    }
-});
-``

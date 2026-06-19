@@ -1,0 +1,1397 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "invalid-data-checking;validation-with-invalid-checkout-data",
+        "keyword": "Scenario Outline",
+        "line": 24,
+        "name": "Validation with invalid checkout data",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 3090962900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1234542899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user click the sign in or Register Button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 886945899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 457013299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "click login button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 153960499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "user should be on the product page",
+            "match": {
+              "location": "step-definitions\\Empty_cart.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4846063700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "user click the shop link in navbar",
+            "match": {
+              "location": "step-definitions\\AddCart.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 968843800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "Add a product to the cart",
+            "match": {
+              "location": "step-definitions\\AddCart.steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5925658700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "user on the vv checkout page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "check email text the email is present in contact information",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "\"\"\"Munisamy\" \"Address\" \"City\" \"635203\" \"9345973279\"",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "click the place order button",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 20,
+            "name": "validation message \"First name is required\" should be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 986057099
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@invalidData",
+            "line": 12
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "invalid-data-checking;validation-with-invalid-checkout-data",
+        "keyword": "Scenario Outline",
+        "line": 25,
+        "name": "Validation with invalid checkout data",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2049727299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 958211400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user click the sign in or Register Button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 972421600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 447538700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "click login button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 140781199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "user should be on the product page",
+            "match": {
+              "location": "step-definitions\\Empty_cart.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5109966599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "user click the shop link in navbar",
+            "match": {
+              "location": "step-definitions\\AddCart.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 871627899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "Add a product to the cart",
+            "match": {
+              "location": "step-definitions\\AddCart.steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5167052400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "user on the vv checkout page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "check email text the email is present in contact information",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "\"Agilan\"\"\" \"Address\" \"City\" \"635203\" \"9345973279\"",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "click the place order button",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 20,
+            "name": "validation message \"Last name is required\" should be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1126739699
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@invalidData",
+            "line": 12
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "invalid-data-checking;validation-with-invalid-checkout-data",
+        "keyword": "Scenario Outline",
+        "line": 26,
+        "name": "Validation with invalid checkout data",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1788138599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1699060400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user click the sign in or Register Button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 826127400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 449621699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "click login button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 128222200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "user should be on the product page",
+            "match": {
+              "location": "step-definitions\\Empty_cart.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4827215499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "user click the shop link in navbar",
+            "match": {
+              "location": "step-definitions\\AddCart.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 862875200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "Add a product to the cart",
+            "match": {
+              "location": "step-definitions\\AddCart.steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5789452000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "user on the vv checkout page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "check email text the email is present in contact information",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "\"Agilan\"\"Munisamy\" \"\" \"City\" \"635203\" \"9345973279\"",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "click the place order button",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 20,
+            "name": "validation message \"Address is required\" should be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 954631999
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@invalidData",
+            "line": 12
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "invalid-data-checking;validation-with-invalid-checkout-data",
+        "keyword": "Scenario Outline",
+        "line": 27,
+        "name": "Validation with invalid checkout data",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2130439700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1039684300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user click the sign in or Register Button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 837862499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 449010300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "click login button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 127972000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "user should be on the product page",
+            "match": {
+              "location": "step-definitions\\Empty_cart.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4555713300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "user click the shop link in navbar",
+            "match": {
+              "location": "step-definitions\\AddCart.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 936936399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "Add a product to the cart",
+            "match": {
+              "location": "step-definitions\\AddCart.steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6611633000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "user on the vv checkout page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "check email text the email is present in contact information",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "\"Agilan\"\"Munisamy\" \"Address\" \"\" \"635203\" \"9345973279\"",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "click the place order button",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 20,
+            "name": "validation message \"City is required\" should be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 967676500
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@invalidData",
+            "line": 12
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "invalid-data-checking;validation-with-invalid-checkout-data",
+        "keyword": "Scenario Outline",
+        "line": 28,
+        "name": "Validation with invalid checkout data",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1977070800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1046823700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user click the sign in or Register Button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 829838499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 516149899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "click login button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 148128000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "user should be on the product page",
+            "match": {
+              "location": "step-definitions\\Empty_cart.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5108260399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "user click the shop link in navbar",
+            "match": {
+              "location": "step-definitions\\AddCart.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 900415600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "Add a product to the cart",
+            "match": {
+              "location": "step-definitions\\AddCart.steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6049702099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "user on the vv checkout page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "check email text the email is present in contact information",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "\"Agilan\"\"Munisamy\" \"Address\" \"City\" \"\" \"9345973279\"",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "click the place order button",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 20,
+            "name": "validation message \"Postal code is required\" should be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 967023399
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@invalidData",
+            "line": 12
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "invalid-data-checking;validation-with-invalid-checkout-data",
+        "keyword": "Scenario Outline",
+        "line": 29,
+        "name": "Validation with invalid checkout data",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1803232600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1484576199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user click the sign in or Register Button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 959133099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 131894400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "click login button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 258265899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "user should be on the product page",
+            "match": {
+              "location": "step-definitions\\Empty_cart.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4740693599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "user click the shop link in navbar",
+            "match": {
+              "location": "step-definitions\\AddCart.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 907253100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "Add a product to the cart",
+            "match": {
+              "location": "step-definitions\\AddCart.steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5745670800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "user on the vv checkout page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "check email text the email is present in contact information",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "\"Agilan\"\"Munisamy\" \"Address\" \"City\" \"123\" \"9345973279\"",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "click the place order button",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 20,
+            "name": "validation message \"Invalid postal code\" should be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 906906100
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@invalidData",
+            "line": 12
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "invalid-data-checking;validation-with-invalid-checkout-data",
+        "keyword": "Scenario Outline",
+        "line": 30,
+        "name": "Validation with invalid checkout data",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1907829099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1125966100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user click the sign in or Register Button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 785461900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 489052299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "click login button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 149501499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "user should be on the product page",
+            "match": {
+              "location": "step-definitions\\Empty_cart.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4543199299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "user click the shop link in navbar",
+            "match": {
+              "location": "step-definitions\\AddCart.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 909247700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "Add a product to the cart",
+            "match": {
+              "location": "step-definitions\\AddCart.steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6001844600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "user on the vv checkout page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "check email text the email is present in contact information",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "\"Agilan\"\"Munisamy\" \"Address\" \"City\" \"635203\" \"\"",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "click the place order button",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 20,
+            "name": "validation message \"Phone number is required\" should be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1056109899
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@invalidData",
+            "line": 12
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "invalid-data-checking;validation-with-invalid-checkout-data",
+        "keyword": "Scenario Outline",
+        "line": 31,
+        "name": "Validation with invalid checkout data",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2535189700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1189396199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user click the sign in or Register Button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 985202000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 298675399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "click login button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 470690300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "user should be on the product page",
+            "match": {
+              "location": "step-definitions\\Empty_cart.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5061193599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "user click the shop link in navbar",
+            "match": {
+              "location": "step-definitions\\AddCart.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 890267800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "Add a product to the cart",
+            "match": {
+              "location": "step-definitions\\AddCart.steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5617453500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "user on the vv checkout page",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "check email text the email is present in contact information",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "\"Agilan\"\"Munisamy\" \"Address\" \"City\" \"635203\" \"12345\"",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "click the place order button",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 20,
+            "name": "validation message \"Invalid phone number\" should be displayed",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 988290699
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@invalidData",
+            "line": 12
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "invalid-data-checking",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Invalid Data checking",
+    "tags": [],
+    "uri": "features\\InValid_UserDetails.feature"
+  }
+]
