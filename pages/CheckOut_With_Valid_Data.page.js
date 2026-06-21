@@ -22,28 +22,27 @@ class VassiValidCheckOut {
     );
   }
   async userDetails(firstName, lastName, address, city, postalCode, phone) {
-    console.log("firstName:", firstName);
-    console.log("lastName:", lastName);
-    console.log("address:", address);
-    console.log("city:", city);
-    console.log("postalCode:", postalCode);
-    console.log("phone:", phone);
 
-    await this.page
-      .locator("#billing-country")
-      .selectOption({ label: "India" });
-    await this.firstName.fill(firstName);
-    await this.lastName.fill(lastName);
-    await this.address.fill(address);
-    await this.city.fill(city);
-    await this.page
-      .locator("#billing-state")
-      .selectOption({ label: "Tamil Nadu" });
-    await this.postalCode.fill(postalCode);
-    await this.phone.fill(phone);
-    await this.postalCode.fill(postalCode);
+  const countryDropdown = this.page.locator("#billing-country");
 
+  if (!(await countryDropdown.isVisible())) {
+    console.log("Saved address found. Skip address entry.");
+    return;
   }
+
+  await countryDropdown.selectOption({ label: "India" });
+
+  await this.firstName.fill(firstName);
+  await this.lastName.fill(lastName);
+  await this.address.fill(address);
+  await this.city.fill(city);
+
+  await this.page.locator("#billing-state")
+    .selectOption({ label: "Tamil Nadu" });
+
+  await this.postalCode.fill(postalCode);
+  await this.phone.fill(phone);
+}
 
   async validateCheckBox() {
     const checkBoxes = this.page.locator(

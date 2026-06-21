@@ -4,17 +4,17 @@
     "elements": [
       {
         "description": "",
-        "id": "invalid-data-checking;validation-with-invalid-checkout-data",
-        "keyword": "Scenario Outline",
-        "line": 24,
-        "name": "Validation with invalid checkout data",
+        "id": "add-product-to-cart;add-product-to-cart",
+        "keyword": "Scenario",
+        "line": 11,
+        "name": "Add Product to cart",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 3090962900
+              "duration": 2041407700
             }
           },
           {
@@ -27,7 +27,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 1234542899
+              "duration": 1027538899
             }
           },
           {
@@ -40,7 +40,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 886945899
+              "duration": 864340199
             }
           },
           {
@@ -53,7 +53,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 457013299
+              "duration": 508806799
             }
           },
           {
@@ -66,7 +66,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 153960499
+              "duration": 140643000
             }
           },
           {
@@ -79,83 +79,33 @@
             },
             "result": {
               "status": "passed",
-              "duration": 4846063700
+              "duration": 3802487900
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
-            "line": 9,
+            "line": 12,
             "name": "user click the shop link in navbar",
             "match": {
               "location": "step-definitions\\AddCart.steps.js:4"
             },
             "result": {
               "status": "passed",
-              "duration": 968843800
+              "duration": 883019899
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 10,
+            "line": 13,
             "name": "Add a product to the cart",
             "match": {
               "location": "step-definitions\\AddCart.steps.js:9"
             },
             "result": {
               "status": "passed",
-              "duration": 5925658700
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 14,
-            "name": "user on the vv checkout page",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 15,
-            "name": "check email text the email is present in contact information",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 17,
-            "name": "\"\"\"Munisamy\" \"Address\" \"City\" \"635203\" \"9345973279\"",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 19,
-            "name": "click the place order button",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 20,
-            "name": "validation message \"First name is required\" should be displayed",
-            "result": {
-              "status": "undefined",
-              "duration": 0
+              "duration": 6343198799
             }
           },
           {
@@ -163,31 +113,42 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 986057099
+              "duration": 868271300
             }
           }
         ],
         "tags": [
           {
-            "name": "@invalidData",
-            "line": 12
+            "name": "@AddProduct",
+            "line": 10
           }
         ],
         "type": "scenario"
-      },
+      }
+    ],
+    "id": "add-product-to-cart",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Add Product to cart",
+    "tags": [],
+    "uri": "features\\AddCart.feature"
+  },
+  {
+    "description": "",
+    "elements": [
       {
         "description": "",
-        "id": "invalid-data-checking;validation-with-invalid-checkout-data",
-        "keyword": "Scenario Outline",
-        "line": 25,
-        "name": "Validation with invalid checkout data",
+        "id": "addcart-check-out-with-empty;add-product-to-the-cart-check-out-empty-user-details",
+        "keyword": "Scenario",
+        "line": 13,
+        "name": "Add product to the cart check out empty user details",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 2049727299
+              "duration": 1847899199
             }
           },
           {
@@ -200,7 +161,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 958211400
+              "duration": 1237394599
             }
           },
           {
@@ -213,20 +174,20 @@
             },
             "result": {
               "status": "passed",
-              "duration": 972421600
+              "duration": 966673299
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
             "line": 6,
-            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
+            "name": "Enter user \"k.aakashbtech@gmail.com\" and \"Aakash@123\"",
             "match": {
               "location": "step-definitions\\login.steps.js:14"
             },
             "result": {
               "status": "passed",
-              "duration": 447538700
+              "duration": 373201199
             }
           },
           {
@@ -239,7 +200,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 140781199
+              "duration": 174124099
             }
           },
           {
@@ -252,7 +213,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 5109966599
+              "duration": 4615715399
             }
           },
           {
@@ -265,7 +226,7 @@
             },
             "result": {
               "status": "passed",
-              "duration": 871627899
+              "duration": 1350785299
             }
           },
           {
@@ -278,57 +239,72 @@
             },
             "result": {
               "status": "passed",
-              "duration": 5167052400
+              "duration": 7192799299
             }
           },
           {
             "arguments": [],
             "keyword": "When ",
             "line": 14,
-            "name": "user on the vv checkout page",
+            "name": "user the cart page after adding a product",
+            "match": {
+              "location": "step-definitions\\AddCartcheckOut.WithEmpty.steps.js:6"
+            },
             "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 15,
-            "name": "check email text the email is present in contact information",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 17,
-            "name": "\"Agilan\"\"\" \"Address\" \"City\" \"635203\" \"9345973279\"",
-            "result": {
-              "status": "undefined",
-              "duration": 0
+              "status": "passed",
+              "duration": 292248099
             }
           },
           {
             "arguments": [],
             "keyword": "And ",
-            "line": 19,
-            "name": "click the place order button",
+            "line": 15,
+            "name": "click the checkout button",
+            "match": {
+              "location": "step-definitions\\AddCartcheckOut.WithEmpty.steps.js:11"
+            },
             "result": {
-              "status": "undefined",
-              "duration": 0
+              "status": "passed",
+              "duration": 1227486300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "check it redirect the order summary page",
+            "match": {
+              "location": "step-definitions\\AddCartcheckOut.WithEmpty.steps.js:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1146437500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "click proceed button",
+            "match": {
+              "location": "step-definitions\\AddCartcheckOut.WithEmpty.steps.js:21"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 187310799
             }
           },
           {
             "arguments": [],
             "keyword": "Then ",
-            "line": 20,
-            "name": "validation message \"Last name is required\" should be displayed",
+            "line": 18,
+            "name": "User can see error message",
+            "match": {
+              "location": "step-definitions\\AddCartcheckOut.WithEmpty.steps.js:26"
+            },
             "result": {
-              "status": "undefined",
-              "duration": 0
+              "status": "passed",
+              "duration": 98686000
             }
           },
           {
@@ -336,1062 +312,2317 @@
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 1126739699
+              "duration": 846704399
             }
           }
         ],
         "tags": [
           {
-            "name": "@invalidData",
-            "line": 12
-          }
-        ],
-        "type": "scenario"
-      },
-      {
-        "description": "",
-        "id": "invalid-data-checking;validation-with-invalid-checkout-data",
-        "keyword": "Scenario Outline",
-        "line": 26,
-        "name": "Validation with invalid checkout data",
-        "steps": [
-          {
-            "keyword": "Before",
-            "hidden": true,
-            "result": {
-              "status": "passed",
-              "duration": 1788138599
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Given ",
-            "line": 4,
-            "name": "user on the E-commerce website home page",
-            "match": {
-              "location": "step-definitions\\login.steps.js:5"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 1699060400
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 5,
-            "name": "user click the sign in or Register Button",
-            "match": {
-              "location": "step-definitions\\login.steps.js:10"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 826127400
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 6,
-            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
-            "match": {
-              "location": "step-definitions\\login.steps.js:14"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 449621699
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 7,
-            "name": "click login button",
-            "match": {
-              "location": "step-definitions\\login.steps.js:18"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 128222200
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 8,
-            "name": "user should be on the product page",
-            "match": {
-              "location": "step-definitions\\Empty_cart.step.js:4"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 4827215499
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 9,
-            "name": "user click the shop link in navbar",
-            "match": {
-              "location": "step-definitions\\AddCart.steps.js:4"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 862875200
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 10,
-            "name": "Add a product to the cart",
-            "match": {
-              "location": "step-definitions\\AddCart.steps.js:9"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 5789452000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 14,
-            "name": "user on the vv checkout page",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 15,
-            "name": "check email text the email is present in contact information",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 17,
-            "name": "\"Agilan\"\"Munisamy\" \"\" \"City\" \"635203\" \"9345973279\"",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 19,
-            "name": "click the place order button",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 20,
-            "name": "validation message \"Address is required\" should be displayed",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "keyword": "After",
-            "hidden": true,
-            "result": {
-              "status": "passed",
-              "duration": 954631999
-            }
-          }
-        ],
-        "tags": [
-          {
-            "name": "@invalidData",
-            "line": 12
-          }
-        ],
-        "type": "scenario"
-      },
-      {
-        "description": "",
-        "id": "invalid-data-checking;validation-with-invalid-checkout-data",
-        "keyword": "Scenario Outline",
-        "line": 27,
-        "name": "Validation with invalid checkout data",
-        "steps": [
-          {
-            "keyword": "Before",
-            "hidden": true,
-            "result": {
-              "status": "passed",
-              "duration": 2130439700
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Given ",
-            "line": 4,
-            "name": "user on the E-commerce website home page",
-            "match": {
-              "location": "step-definitions\\login.steps.js:5"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 1039684300
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 5,
-            "name": "user click the sign in or Register Button",
-            "match": {
-              "location": "step-definitions\\login.steps.js:10"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 837862499
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 6,
-            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
-            "match": {
-              "location": "step-definitions\\login.steps.js:14"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 449010300
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 7,
-            "name": "click login button",
-            "match": {
-              "location": "step-definitions\\login.steps.js:18"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 127972000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 8,
-            "name": "user should be on the product page",
-            "match": {
-              "location": "step-definitions\\Empty_cart.step.js:4"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 4555713300
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 9,
-            "name": "user click the shop link in navbar",
-            "match": {
-              "location": "step-definitions\\AddCart.steps.js:4"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 936936399
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 10,
-            "name": "Add a product to the cart",
-            "match": {
-              "location": "step-definitions\\AddCart.steps.js:9"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 6611633000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 14,
-            "name": "user on the vv checkout page",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 15,
-            "name": "check email text the email is present in contact information",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 17,
-            "name": "\"Agilan\"\"Munisamy\" \"Address\" \"\" \"635203\" \"9345973279\"",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 19,
-            "name": "click the place order button",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 20,
-            "name": "validation message \"City is required\" should be displayed",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "keyword": "After",
-            "hidden": true,
-            "result": {
-              "status": "passed",
-              "duration": 967676500
-            }
-          }
-        ],
-        "tags": [
-          {
-            "name": "@invalidData",
-            "line": 12
-          }
-        ],
-        "type": "scenario"
-      },
-      {
-        "description": "",
-        "id": "invalid-data-checking;validation-with-invalid-checkout-data",
-        "keyword": "Scenario Outline",
-        "line": 28,
-        "name": "Validation with invalid checkout data",
-        "steps": [
-          {
-            "keyword": "Before",
-            "hidden": true,
-            "result": {
-              "status": "passed",
-              "duration": 1977070800
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Given ",
-            "line": 4,
-            "name": "user on the E-commerce website home page",
-            "match": {
-              "location": "step-definitions\\login.steps.js:5"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 1046823700
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 5,
-            "name": "user click the sign in or Register Button",
-            "match": {
-              "location": "step-definitions\\login.steps.js:10"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 829838499
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 6,
-            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
-            "match": {
-              "location": "step-definitions\\login.steps.js:14"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 516149899
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 7,
-            "name": "click login button",
-            "match": {
-              "location": "step-definitions\\login.steps.js:18"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 148128000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 8,
-            "name": "user should be on the product page",
-            "match": {
-              "location": "step-definitions\\Empty_cart.step.js:4"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 5108260399
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 9,
-            "name": "user click the shop link in navbar",
-            "match": {
-              "location": "step-definitions\\AddCart.steps.js:4"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 900415600
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 10,
-            "name": "Add a product to the cart",
-            "match": {
-              "location": "step-definitions\\AddCart.steps.js:9"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 6049702099
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 14,
-            "name": "user on the vv checkout page",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 15,
-            "name": "check email text the email is present in contact information",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 17,
-            "name": "\"Agilan\"\"Munisamy\" \"Address\" \"City\" \"\" \"9345973279\"",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 19,
-            "name": "click the place order button",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 20,
-            "name": "validation message \"Postal code is required\" should be displayed",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "keyword": "After",
-            "hidden": true,
-            "result": {
-              "status": "passed",
-              "duration": 967023399
-            }
-          }
-        ],
-        "tags": [
-          {
-            "name": "@invalidData",
-            "line": 12
-          }
-        ],
-        "type": "scenario"
-      },
-      {
-        "description": "",
-        "id": "invalid-data-checking;validation-with-invalid-checkout-data",
-        "keyword": "Scenario Outline",
-        "line": 29,
-        "name": "Validation with invalid checkout data",
-        "steps": [
-          {
-            "keyword": "Before",
-            "hidden": true,
-            "result": {
-              "status": "passed",
-              "duration": 1803232600
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Given ",
-            "line": 4,
-            "name": "user on the E-commerce website home page",
-            "match": {
-              "location": "step-definitions\\login.steps.js:5"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 1484576199
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 5,
-            "name": "user click the sign in or Register Button",
-            "match": {
-              "location": "step-definitions\\login.steps.js:10"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 959133099
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 6,
-            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
-            "match": {
-              "location": "step-definitions\\login.steps.js:14"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 131894400
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 7,
-            "name": "click login button",
-            "match": {
-              "location": "step-definitions\\login.steps.js:18"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 258265899
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 8,
-            "name": "user should be on the product page",
-            "match": {
-              "location": "step-definitions\\Empty_cart.step.js:4"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 4740693599
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 9,
-            "name": "user click the shop link in navbar",
-            "match": {
-              "location": "step-definitions\\AddCart.steps.js:4"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 907253100
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 10,
-            "name": "Add a product to the cart",
-            "match": {
-              "location": "step-definitions\\AddCart.steps.js:9"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 5745670800
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 14,
-            "name": "user on the vv checkout page",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 15,
-            "name": "check email text the email is present in contact information",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 17,
-            "name": "\"Agilan\"\"Munisamy\" \"Address\" \"City\" \"123\" \"9345973279\"",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 19,
-            "name": "click the place order button",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 20,
-            "name": "validation message \"Invalid postal code\" should be displayed",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "keyword": "After",
-            "hidden": true,
-            "result": {
-              "status": "passed",
-              "duration": 906906100
-            }
-          }
-        ],
-        "tags": [
-          {
-            "name": "@invalidData",
-            "line": 12
-          }
-        ],
-        "type": "scenario"
-      },
-      {
-        "description": "",
-        "id": "invalid-data-checking;validation-with-invalid-checkout-data",
-        "keyword": "Scenario Outline",
-        "line": 30,
-        "name": "Validation with invalid checkout data",
-        "steps": [
-          {
-            "keyword": "Before",
-            "hidden": true,
-            "result": {
-              "status": "passed",
-              "duration": 1907829099
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Given ",
-            "line": 4,
-            "name": "user on the E-commerce website home page",
-            "match": {
-              "location": "step-definitions\\login.steps.js:5"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 1125966100
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 5,
-            "name": "user click the sign in or Register Button",
-            "match": {
-              "location": "step-definitions\\login.steps.js:10"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 785461900
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 6,
-            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
-            "match": {
-              "location": "step-definitions\\login.steps.js:14"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 489052299
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 7,
-            "name": "click login button",
-            "match": {
-              "location": "step-definitions\\login.steps.js:18"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 149501499
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 8,
-            "name": "user should be on the product page",
-            "match": {
-              "location": "step-definitions\\Empty_cart.step.js:4"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 4543199299
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 9,
-            "name": "user click the shop link in navbar",
-            "match": {
-              "location": "step-definitions\\AddCart.steps.js:4"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 909247700
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 10,
-            "name": "Add a product to the cart",
-            "match": {
-              "location": "step-definitions\\AddCart.steps.js:9"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 6001844600
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 14,
-            "name": "user on the vv checkout page",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 15,
-            "name": "check email text the email is present in contact information",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 17,
-            "name": "\"Agilan\"\"Munisamy\" \"Address\" \"City\" \"635203\" \"\"",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 19,
-            "name": "click the place order button",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 20,
-            "name": "validation message \"Phone number is required\" should be displayed",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "keyword": "After",
-            "hidden": true,
-            "result": {
-              "status": "passed",
-              "duration": 1056109899
-            }
-          }
-        ],
-        "tags": [
-          {
-            "name": "@invalidData",
-            "line": 12
-          }
-        ],
-        "type": "scenario"
-      },
-      {
-        "description": "",
-        "id": "invalid-data-checking;validation-with-invalid-checkout-data",
-        "keyword": "Scenario Outline",
-        "line": 31,
-        "name": "Validation with invalid checkout data",
-        "steps": [
-          {
-            "keyword": "Before",
-            "hidden": true,
-            "result": {
-              "status": "passed",
-              "duration": 2535189700
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Given ",
-            "line": 4,
-            "name": "user on the E-commerce website home page",
-            "match": {
-              "location": "step-definitions\\login.steps.js:5"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 1189396199
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 5,
-            "name": "user click the sign in or Register Button",
-            "match": {
-              "location": "step-definitions\\login.steps.js:10"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 985202000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 6,
-            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
-            "match": {
-              "location": "step-definitions\\login.steps.js:14"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 298675399
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 7,
-            "name": "click login button",
-            "match": {
-              "location": "step-definitions\\login.steps.js:18"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 470690300
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 8,
-            "name": "user should be on the product page",
-            "match": {
-              "location": "step-definitions\\Empty_cart.step.js:4"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 5061193599
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 9,
-            "name": "user click the shop link in navbar",
-            "match": {
-              "location": "step-definitions\\AddCart.steps.js:4"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 890267800
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 10,
-            "name": "Add a product to the cart",
-            "match": {
-              "location": "step-definitions\\AddCart.steps.js:9"
-            },
-            "result": {
-              "status": "passed",
-              "duration": 5617453500
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 14,
-            "name": "user on the vv checkout page",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 15,
-            "name": "check email text the email is present in contact information",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "When ",
-            "line": 17,
-            "name": "\"Agilan\"\"Munisamy\" \"Address\" \"City\" \"635203\" \"12345\"",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "And ",
-            "line": 19,
-            "name": "click the place order button",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Then ",
-            "line": 20,
-            "name": "validation message \"Invalid phone number\" should be displayed",
-            "result": {
-              "status": "undefined",
-              "duration": 0
-            }
-          },
-          {
-            "keyword": "After",
-            "hidden": true,
-            "result": {
-              "status": "passed",
-              "duration": 988290699
-            }
-          }
-        ],
-        "tags": [
-          {
-            "name": "@invalidData",
+            "name": "@Add_To_cart_With_Empty_Details",
             "line": 12
           }
         ],
         "type": "scenario"
       }
     ],
-    "id": "invalid-data-checking",
+    "id": "addcart-check-out-with-empty",
     "line": 1,
     "keyword": "Feature",
-    "name": "Invalid Data checking",
+    "name": "AddCart Check out with empty",
     "tags": [],
-    "uri": "features\\InValid_UserDetails.feature"
+    "uri": "features\\AddCartcheckOut.WithEmpty.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "checkout-functionality;checkout-with-valid-data",
+        "keyword": "Scenario",
+        "line": 16,
+        "name": "Checkout with valid data",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1903231299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 947791400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user click the sign in or Register Button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 781941499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Enter user \"agilanmunisamy2003@gmail.com\" and \"Agilan@123\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 391312000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "click login button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 159518500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "user should be on the product page",
+            "match": {
+              "location": "step-definitions\\Empty_cart.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4838440899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "user click the shop link in navbar",
+            "match": {
+              "location": "step-definitions\\AddCart.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 888824100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "Add a product to the cart",
+            "match": {
+              "location": "step-definitions\\AddCart.steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6236795200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "user the cart page after adding a product",
+            "match": {
+              "location": "step-definitions\\AddCartcheckOut.WithEmpty.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 177856599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "click the checkout button",
+            "match": {
+              "location": "step-definitions\\AddCartcheckOut.WithEmpty.steps.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1174992500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "check it redirect the order summary page",
+            "match": {
+              "location": "step-definitions\\AddCartcheckOut.WithEmpty.steps.js:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1202891999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "user on checkout page",
+            "match": {
+              "location": "step-definitions\\CheckOut_With_Valid_Data.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 49314100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "Confirm the email is present in contact information",
+            "match": {
+              "location": "step-definitions\\CheckOut_With_Valid_Data.steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 46795399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 21,
+            "name": "user enter checkout details",
+            "match": {
+              "location": "step-definitions\\CheckOut_With_Valid_Data.steps.js:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 13171699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "user click the both check box of Addition order information",
+            "match": {
+              "location": "step-definitions\\CheckOut_With_Valid_Data.steps.js:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 353628400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 23,
+            "name": "user verifies order summary",
+            "match": {
+              "location": "step-definitions\\CheckOut_With_Valid_Data.steps.js:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10649700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 24,
+            "name": "click the place order button the check out page",
+            "match": {
+              "location": "step-definitions\\CheckOut_With_Valid_Data.steps.js:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3556041199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1016100600
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@checkoutValid",
+            "line": 15
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "checkout-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Checkout functionality",
+    "tags": [],
+    "uri": "features\\CheckOut_With_Valid_Data.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "check-all-tags;validate-the-all-tags-in-vaseegrah-veda",
+        "keyword": "Scenario",
+        "line": 11,
+        "name": "Validate the all tags in Vaseegrah veda",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1829696400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 949674500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user click the sign in or Register Button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 789611000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 496505100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "click login button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 129029599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "user should be on the product page",
+            "match": {
+              "location": "step-definitions\\Empty_cart.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5189451100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "user click the shop link vv home page",
+            "match": {
+              "location": "step-definitions\\CheckTagsProduct.step.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 903298699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "click all tags check the relavent product is visible",
+            "match": {
+              "location": "step-definitions\\CheckTagsProduct.step.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 55262222000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 858247900
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Tags",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "check-all-tags",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "check all tags",
+    "tags": [],
+    "uri": "features\\CheckTagsProducts.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "add-cart;empty-cart",
+        "keyword": "Scenario",
+        "line": 11,
+        "name": "Empty cart",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2058901399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2659723499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user click the sign in or Register Button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 952916700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 91651600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "click login button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 315410899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "user should be on the product page",
+            "match": {
+              "location": "step-definitions\\Empty_cart.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5872110899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "user click on the cart",
+            "match": {
+              "location": "step-definitions\\Empty_cart.step.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 92019399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "message should be \"No products in the cart.\"",
+            "match": {
+              "location": "step-definitions\\Empty_cart.step.js:14"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5010619400,
+              "error_message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('No products in the cart.')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"to.be.visible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('No products in the cart.')\u001b[22m\n\n    at captureRawStack (C:\\Users\\amunisam\\OneDrive - Capgemini\\Desktop\\E-Commerce Website\\node_modules\\playwright-core\\lib\\coreBundle.js:3130:17)\n    at callMatcherAsStep (C:\\Users\\amunisam\\OneDrive - Capgemini\\Desktop\\E-Commerce Website\\node_modules\\playwright\\lib\\matchers\\expect.js:12873:57)\n    at Object.toBeVisible (C:\\Users\\amunisam\\OneDrive - Capgemini\\Desktop\\E-Commerce Website\\node_modules\\playwright\\lib\\matchers\\expect.js:12863:23)\n    at VassiEmptyCart.ExpectMessage (C:\\Users\\amunisam\\OneDrive - Capgemini\\Desktop\\E-Commerce Website\\pages\\Empty_Cart.page.js:16:57)\n    at World.<anonymous> (C:\\Users\\amunisam\\OneDrive - Capgemini\\Desktop\\E-Commerce Website\\step-definitions\\Empty_cart.step.js:15:26)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "user clicks the close button",
+            "match": {
+              "location": "step-definitions\\Empty_cart.step.js:18"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2916277399
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@EmptyCart",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "add-cart",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Add Cart",
+    "tags": [],
+    "uri": "features\\Empty_Cart.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "empty-wishlist;empty-wishlist",
+        "keyword": "Scenario",
+        "line": 11,
+        "name": "Empty WishList",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2662140499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1124703099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user click the sign in or Register Button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 812925499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 105669900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "click login button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 104229499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "user should be on the product page",
+            "match": {
+              "location": "step-definitions\\Empty_cart.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6782943599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "user click on the Empty WishList",
+            "match": {
+              "location": "step-definitions\\Empty_WishList.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1124670600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "user should able see the message",
+            "match": {
+              "location": "step-definitions\\Empty_WishList.step.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 122038900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 14,
+            "name": "goback to home page",
+            "match": {
+              "location": "step-definitions\\Empty_WishList.step.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1580299999
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 841474800
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@EmptyWishList",
+            "line": 10
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "empty-wishlist",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Empty WishList",
+    "tags": [],
+    "uri": "features\\Empty_WishList.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "remove-product-in-cart;remove-product-in-the-cart-page",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "Remove Product in the cart page",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2139440200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2286942399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user click the sign in or Register Button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 968227500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 169691200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "click login button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 119726699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "user should be on the product page",
+            "match": {
+              "location": "step-definitions\\Empty_cart.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3754457200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "user click the product cart page",
+            "match": {
+              "location": "step-definitions\\RemoveProductInCart.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 96083700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "click to remove all product in the product page",
+            "match": {
+              "location": "step-definitions\\RemoveProductInCart.steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4576458699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "After remove all product user can able to see the message like no product like that",
+            "match": {
+              "location": "step-definitions\\RemoveProductInCart.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 63686399
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 715612899
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@RemoveCart",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "remove-product-in-cart",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Remove product in cart",
+    "tags": [],
+    "uri": "features\\RemoveProductInCart.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-e-commerce-website-(vaseegrah-veda);valid-login-functionality",
+        "keyword": "Scenario Outline",
+        "line": 13,
+        "name": "Valid login functionality",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1839591100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 914064299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "user click the sign in or Register Button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 771441800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "Enter user \"agilanmunisamy2003@gmail.com\" and \"Agilan@123\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 412619600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "click login button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 189876799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "Check your on the product page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 77660799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 712738500
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@valid_Login",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-e-commerce-website-(vaseegrah-veda);invalid-login-functionality",
+        "keyword": "Scenario Outline",
+        "line": 26,
+        "name": "Invalid login functionality",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1693858999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 18,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1010090500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 19,
+            "name": "user click the sign in or Register Button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 650498200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "Enter user \"\" and \"\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 70480299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 21,
+            "name": "click login button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 93673799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 22,
+            "name": "check \"Wrong username or password. Please try again!!!\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1350927100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 686453299
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Invalid_Login",
+            "line": 16
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-e-commerce-website-(vaseegrah-veda);invalid-login-functionality",
+        "keyword": "Scenario Outline",
+        "line": 27,
+        "name": "Invalid login functionality",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1642135699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 18,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1044152400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 19,
+            "name": "user click the sign in or Register Button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 794490299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@12\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 455594199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 21,
+            "name": "click login button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 110609900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 22,
+            "name": "check \"Wrong username or password. Please try again!!!\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 423743600
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 706478099
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Invalid_Login",
+            "line": 16
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-e-commerce-website-(vaseegrah-veda);invalid-login-functionality",
+        "keyword": "Scenario Outline",
+        "line": 28,
+        "name": "Invalid login functionality",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1686024699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 18,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 997644300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 19,
+            "name": "user click the sign in or Register Button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 762094200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "Enter user \"agilan62436@gmail.com\" and \"Agilan@123\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 119804200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 21,
+            "name": "click login button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 333891699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 22,
+            "name": "check \"Wrong username or password. Please try again!!!\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1135066700
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 706802400
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Invalid_Login",
+            "line": 16
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-e-commerce-website-(vaseegrah-veda)",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login E-commerce website (Vaseegrah veda)",
+    "tags": [],
+    "uri": "features\\login.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "logout-functionality-(vaseegrah-veda);validating-logout-functionality",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "Validating logout functionality",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2082858100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1302286300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user click the sign in or Register Button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 809307499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 141558900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "click login button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 96154999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "user clicks on account section",
+            "match": {
+              "location": "step-definitions\\logout.steps.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4246866899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "user clicks on logout button",
+            "match": {
+              "location": "step-definitions\\logout.steps.js:8"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 32027811100,
+              "error_message": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText('Log Out', { exact: true })\u001b[22m\n\u001b[2m    - locator resolved to <a class=\"tips\" title=\"Log out\" href=\"https://vaseegrahveda.com/wp-login.php?action=logout&redirect_to=https%3A%2F%2Fvaseegrahveda.com&_wpnonce=817631374a\">Log Out</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    57 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at VasiLogout.clickLogout (C:\\Users\\amunisam\\OneDrive - Capgemini\\Desktop\\E-Commerce Website\\pages\\Logout.page.js:15:63)\n    at async World.<anonymous> (C:\\Users\\amunisam\\OneDrive - Capgemini\\Desktop\\E-Commerce Website\\step-definitions\\logout.steps.js:9:5)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "user should be logged out successfully",
+            "match": {
+              "location": "step-definitions\\logout.steps.js:12"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1183868599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@logout",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "logout-functionality-(vaseegrah-veda)",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Logout functionality (Vaseegrah veda)",
+    "tags": [],
+    "uri": "features\\logut.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "navbar-(vaseegrah-veda);validate-navbar-functionality",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "Validate navbar functionality",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2111420400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1021892900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user click the sign in or Register Button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1024313699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "Enter user \"agilan2472003@gmail.com\" and \"Agilan@123\"",
+            "match": {
+              "location": "step-definitions\\login.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 450690699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "click login button",
+            "match": {
+              "location": "step-definitions\\login.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 145402500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 12,
+            "name": "user is on the home page",
+            "match": {
+              "location": "step-definitions\\navbar.steps.js:3"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1060225699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 13,
+            "name": "user hovers over the All Categories menu should displayed all listed products",
+            "match": {
+              "location": "step-definitions\\navbar.steps.js:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 156555999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "user clicks the Shop page link should be redirected to the Shop page",
+            "match": {
+              "location": "step-definitions\\navbar.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 203493400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "user clicks the Contact page link should be redirected to the Contact page",
+            "match": {
+              "location": "step-definitions\\navbar.steps.js:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2136223099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "user clicks the About page link should be redirected to the About page",
+            "match": {
+              "location": "step-definitions\\navbar.steps.js:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1707792900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "user clicks the My Account page link should be redirected to the My Account page",
+            "match": {
+              "location": "step-definitions\\navbar.steps.js:45"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1181234100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "again user on the home page",
+            "match": {
+              "location": "step-definitions\\navbar.steps.js:54"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1361922699
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 845041300
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@navbar",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "navbar-(vaseegrah-veda)",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Navbar (Vaseegrah Veda)",
+    "tags": [],
+    "uri": "features\\navbar.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "register-page-(vaseegrah-veda);validating-the-register-page-with-valid-email",
+        "keyword": "Scenario Outline",
+        "line": 19,
+        "name": "Validating the register page with valid email",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1696429799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1073146599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "click the sign or register",
+            "match": {
+              "location": "step-definitions\\register.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 788737699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "click the create a account",
+            "match": {
+              "location": "step-definitions\\register.steps.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 723729599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "Enter you \"testuser123@gmail.com\" in textbox",
+            "match": {
+              "location": "step-definitions\\register.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 376484400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "click the register button",
+            "match": {
+              "location": "step-definitions\\register.steps.js:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 987777400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "user on my account page",
+            "match": {
+              "location": "step-definitions\\register.steps.js:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 28769199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 817946400
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ValidRegister",
+            "line": 8
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "register-page-(vaseegrah-veda);validating-register-with-existing-email",
+        "keyword": "Scenario Outline",
+        "line": 34,
+        "name": "Validating register with existing email",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1693325300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user on the E-commerce website home page",
+            "match": {
+              "location": "step-definitions\\login.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1013836400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 26,
+            "name": "click the sign or register",
+            "match": {
+              "location": "step-definitions\\register.steps.js:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 678687800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 27,
+            "name": "click the create a account",
+            "match": {
+              "location": "step-definitions\\register.steps.js:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 988508800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 28,
+            "name": "Enter you \"agilanmunisamy2003@gmail.com\" in textbox",
+            "match": {
+              "location": "step-definitions\\register.steps.js:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 468617299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 29,
+            "name": "click the register button",
+            "match": {
+              "location": "step-definitions\\register.steps.js:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 904892799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 30,
+            "name": "user should see register error message",
+            "match": {
+              "location": "step-definitions\\register.steps.js:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 293600
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 825108300
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@InvalidRegister",
+            "line": 23
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "register-page-(vaseegrah-veda)",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Register Page (Vaseegrah veda)",
+    "tags": [],
+    "uri": "features\\register.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "search-bar-validation---vaseegrah-veda;validate-search-with-different-inputs",
+        "keyword": "Scenario Outline",
+        "line": 13,
+        "name": "Validate search with different inputs",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1933578700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "user is on vaseegrah veda home page",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4391239300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "user enters \"Hair oil\" in the search bar",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 50038000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "user clicks the search button",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 946478600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "\"18 results\" should be displayed",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 260536000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 866573299
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@searchbar",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "search-bar-validation---vaseegrah-veda;validate-search-with-different-inputs",
+        "keyword": "Scenario Outline",
+        "line": 14,
+        "name": "Validate search with different inputs",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1651889399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "user is on vaseegrah veda home page",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2642771799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "user enters \"HAIR OIL\" in the search bar",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 51121099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "user clicks the search button",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 951687900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "\"18 results\" should be displayed",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 247839800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 713685899
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@searchbar",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "search-bar-validation---vaseegrah-veda;validate-search-with-different-inputs",
+        "keyword": "Scenario Outline",
+        "line": 15,
+        "name": "Validate search with different inputs",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1750049400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "user is on vaseegrah veda home page",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2259330599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "user enters \"7868242626629364\" in the search bar",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 50197999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "user clicks the search button",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 923273300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "\"No products were found matching your selection\" should be displayed",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 239397699
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 670461899
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@searchbar",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "search-bar-validation---vaseegrah-veda;validate-search-with-different-inputs",
+        "keyword": "Scenario Outline",
+        "line": 16,
+        "name": "Validate search with different inputs",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1851284499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "user is on vaseegrah veda home page",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2118730500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "user enters \"@%%&^&^*$%%$^\" in the search bar",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 78559799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "user clicks the search button",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 868725199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "\"No products were found matching your selection\" should be displayed",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 873152499
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 932917399
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@searchbar",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "search-bar-validation---vaseegrah-veda;validate-search-with-different-inputs",
+        "keyword": "Scenario Outline",
+        "line": 17,
+        "name": "Validate search with different inputs",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1949605199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "user is on vaseegrah veda home page",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2302604800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "user enters \"hqgedgi2gd2gdg\" in the search bar",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 47888099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "user clicks the search button",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 886298799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "\"No products were found matching your selection\" should be displayed",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 249052299
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 724817700
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@searchbar",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "search-bar-validation---vaseegrah-veda;validate-search-with-different-inputs",
+        "keyword": "Scenario Outline",
+        "line": 18,
+        "name": "Validate search with different inputs",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1747542299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "user is on vaseegrah veda home page",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2345277000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "user enters \"randomtest123\" in the search bar",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 50159299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "user clicks the search button",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 892565300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "\"No products were found matching your selection\" should be displayed",
+            "match": {
+              "location": "step-definitions\\Searchbar.steps.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 266801999
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 692356599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@searchbar",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "search-bar-validation---vaseegrah-veda",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Search Bar Validation - Vaseegrah Veda",
+    "tags": [],
+    "uri": "features\\searchbar.feature"
   }
 ]

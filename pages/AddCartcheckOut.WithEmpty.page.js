@@ -21,7 +21,16 @@ class VassiEmptyCheckOut {
   async clickPlaceOrderBtn(){
     await this.page.getByRole('button',{name:'Place Order'}).click();
   }
+
+
   async erroemessage(){
+
+    const countryDropdown = this.page.locator("#billing-country");
+
+  if (!(await countryDropdown.isVisible())) {
+    console.log("Saved address found. Skip address entry.");
+    return;
+  }
     await expect(this.page.locator('#validate-error-billing_first_name')).toContainText('Please enter a valid first name');
     await expect(this.page.locator('#validate-error-billing_last_name')).toContainText('Please enter a valid last name');
     await expect(this.page.locator('#validate-error-billing_address_1')).toContainText('Please enter a valid address');

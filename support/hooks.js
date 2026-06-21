@@ -15,7 +15,7 @@ const { VassiRemoveProduct } = require("../pages/RemoveProductInCart.page");
 const { VassiTags } = require("../pages/CheckTagsProducts.page");
 const { VassiEmptyCheckOut} = require("../pages/AddCartcheckOut.WithEmpty.page");
 const { FilterProduct } = require("../pages/Product_Filter.page");
-const{VassiInValidData} = require ('../pages/InValid_UserDeatils.page');
+// const{VassiInValidData} = require ('../pages/InValid_UserDeatils.page');
 
 const {
   VassiValidCheckOut,
@@ -60,8 +60,8 @@ Before(async function () {
   this.VassiTags = new VassiTags(this.page);
   this.VassiEmptyCheckOut = new VassiEmptyCheckOut(this.page);
   this.VassiValidCheckOut = new VassiValidCheckOut(this.page);
-  this.FilterProduct = new FilterProduct(this.page);
-  this.VassiInValidData = new VassiInValidData(this.page);
+  // this.FilterProduct = new FilterProduct(this.page);
+  // this.VassiInValidData = new VassiInValidData(this.page);
   
 });
 
